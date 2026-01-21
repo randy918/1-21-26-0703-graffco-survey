@@ -1,10 +1,24 @@
 
+import _ from "https://cdn.jsdelivr.net/npm/underscore@1.13.6/modules/index-all.js";
+
+
 document.addEventListener("DOMContentLoaded", function () {
     // Your code here
 
     document.body.style.backgroundColor = 'green';
 
     //>  ███████████████ OPEN WEATHER API d1a7fcdb2d6f38c6b216b37322444de9
+
+ function r(min, max) {
+        // 2.0, accepts single value for 1-x
+        if (max === undefined) {
+            max = min;
+            min = 1;
+        }
+        const randomNumber = min - 1 + Math.ceil(Math.random() * (max + 1 - min));
+        return randomNumber;
+    }
+
 
     //>  ████████████████████████████████████  BRIGHT BACKGROUND
 
